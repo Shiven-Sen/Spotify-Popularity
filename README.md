@@ -1,7 +1,5 @@
 # 🎵 Spotify Song Popularity Predictor
 
-**Difficulty: 5/10 — API integration with advanced regression**
-
 ## What It Is
 
 Use Spotify audio features like tempo, energy, danceability, and valence to train a regression model that predicts a track's popularity score. Compare tree-based models against a linear baseline and explain what actually drives popularity using SHAP values.
